@@ -91,7 +91,7 @@ const topics: Topic[] = [
   },
   {
     title: 'Location',
-    body: <p>Venue for JavaZone 2027: TBA.</p>,
+    body: <p>JavaZone 2027 is held at Oslo Spektrum on September 15–16. Workshops are held at Rebel, Oslo on September 14.</p>,
   },
   {
     title: "What's in it for me?",

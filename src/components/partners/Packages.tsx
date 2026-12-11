@@ -10,7 +10,7 @@ const PackageTitle = ({ name, price }: { name: string; price: string }) => (
 
 const packages: Topic[] = [
   {
-    title: <PackageTitle name="Standard package" price="TBA" />,
+    title: <PackageTitle name="Standard package" price="NOK 104,000 ex. VAT" />,
     body: (
       <ul>
         <li>6 square meters (3x2) with back and side wall, in the main conference hall.</li>
@@ -28,7 +28,7 @@ const packages: Topic[] = [
     ),
   },
   {
-    title: <PackageTitle name="Restaurant stand" price="TBA" />,
+    title: <PackageTitle name="Restaurant stand" price="NOK 197,000 ex. VAT" />,
     body: (
       <ul>
         <li>All the benefits of the standard package with a restaurant stand</li>
@@ -39,7 +39,7 @@ const packages: Topic[] = [
     ),
   },
   {
-    title: <PackageTitle name="Concept stand" price="TBA" />,
+    title: <PackageTitle name="Concept stand" price="NOK 197,000 ex. VAT" />,
     body: (
       <ul>
         <li>All the benefits of the standard package.</li>
@@ -49,7 +49,7 @@ const packages: Topic[] = [
     ),
   },
   {
-    title: <PackageTitle name="Extended package" price="TBA" />,
+    title: <PackageTitle name="Extended package" price="NOK 166,000 ex. VAT" />,
     body: (
       <ul>
         <li>Same as Standard upgraded to 12 square meters</li>
@@ -57,13 +57,19 @@ const packages: Topic[] = [
     ),
   },
   {
-    title: <PackageTitle name="Partner tickets" price="TBA" />,
+    title: <PackageTitle name="Partner tickets" price="NOK 9,550 ex. VAT, incl. ticket fee" />,
     body: (
-      <p>
-        You have four flexible stand tickets included in your partnership package. These are intended for stand personnel, and do not give access to
-        the talks. You must order tickets for all your employees that want to attend a talk (or if you have more than four who need to be on the stand
-        at once). Ordering details: TBA.
-      </p>
+      <>
+        <p>
+          You have four flexible stand tickets included in your partnership package. These are intended for stand personnel, and do not give access to
+          the talks. You must order tickets for all your employees that want to attend a talk (or if you have more than four who need to be on the
+          stand at once).
+        </p>
+        <p>
+          Partner tickets can be ordered from January 15 until May 15, 2027, and you can adjust the number of tickets throughout that period. Tickets
+          ordered by May 15 are distributed round robin between the partners. Any tickets left after May 15 are first come, first served.
+        </p>
+      </>
     ),
   },
 ]

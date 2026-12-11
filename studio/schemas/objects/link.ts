@@ -11,7 +11,6 @@ export const ROUTES = [
   { title: 'Tickets', value: '/tickets' },
   { title: 'About', value: '/about' },
   { title: 'Partner', value: '/partner' },
-  { title: 'Partner info', value: '/partner/info' },
   { title: 'Volunteer', value: '/volunteer' },
   { title: 'Speaker', value: '/speaker' },
   { title: 'Speaker – family ticket', value: '/speaker/family-ticket' },

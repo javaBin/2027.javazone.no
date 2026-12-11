@@ -2,7 +2,7 @@
   "main": {
     "path": "/",
     "title": "JavaZone 2027",
-    "description": "JavaZone 2027 — the biggest community-driven developer conference, in Norway. Dates and venue to be announced."
+    "description": "JavaZone 2027 — the biggest community-driven developer conference, in Norway. September 15–16 at Oslo Spektrum, with workshops on September 14."
   },
   "about": {
     "path": "/about",
@@ -29,11 +29,6 @@
     "path": "/partner",
     "title": "Partner with Us | JavaZone 2027",
     "description": "Become a JavaZone 2027 partner. Learn about partnership packages and how to get in touch with the team about sponsoring the conference."
-  },
-  "partnerInfo": {
-    "path": "/partner/info",
-    "title": "Partner Information | JavaZone 2027",
-    "description": "Detailed information for JavaZone 2027 partners — available packages and tickets, and how to contact the partner team."
   },
   "program": {
     "path": "/program",
