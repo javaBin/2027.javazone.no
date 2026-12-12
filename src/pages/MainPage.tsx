@@ -4,8 +4,9 @@ import pageMeta from '@/data/pageMeta.json'
 import { useOpenGraph } from '@/hooks/useOpenGraph'
 
 const facts = [
-  { label: 'Dates', value: 'TBA' },
-  { label: 'Venue', value: 'TBA' },
+  { label: 'Conference', value: 'September 15–16' },
+  { label: 'Workshops', value: 'September 14' },
+  { label: 'Venue', value: 'Oslo Spektrum' },
   { label: 'Organized by', value: 'javaBin' },
 ]
 

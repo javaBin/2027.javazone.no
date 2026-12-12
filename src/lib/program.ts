@@ -49,7 +49,7 @@ export function getSessionEnd(session: Session): Date | null {
   return null
 }
 
-// The conference is a single physical event in Lillestrøm — always render session
+// The conference is a single physical event in Oslo — always render session
 // times/days in Oslo's wall-clock time, regardless of the viewer's own timezone.
 const CONFERENCE_TIME_ZONE = 'Europe/Oslo'
 

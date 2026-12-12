@@ -6,7 +6,7 @@ import { useOpenGraph } from '@/hooks/useOpenGraph'
 const faq: Topic[] = [
   {
     title: 'When do ticket sales open?',
-    body: <p>TBA.</p>,
+    body: <p>Regular ticket sales open on March 1, 2027.</p>,
   },
   {
     title: 'How much does a ticket cost?',
@@ -22,8 +22,8 @@ const faq: Topic[] = [
     ),
   },
   {
-    title: 'Where is JavaZone 2027 held?',
-    body: <p>Dates and venue for JavaZone 2027 are TBA.</p>,
+    title: 'When and where is JavaZone 2027 held?',
+    body: <p>JavaZone 2027 is held at Oslo Spektrum on September 15–16, with workshops at Rebel, Oslo on September 14.</p>,
   },
   {
     title: 'Can I transfer my ticket to someone else?',
@@ -67,7 +67,7 @@ const TicketsPage = () => {
   return (
     <>
       <PageHeader eyebrow="Tickets" title="Ticket sales for JavaZone 2027 have not opened yet">
-        <p>Dates and venue for JavaZone 2027 are TBA. Check back here for ticket sales.</p>
+        <p>JavaZone 2027 takes place at Oslo Spektrum on September 15–16, with workshops on September 14. Ticket sales open on March 1.</p>
         <p className="text-base">
           If you're buying tickets on behalf of one of our partners, see the <a href="/partner">partner page</a> instead.
         </p>

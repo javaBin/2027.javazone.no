@@ -6,14 +6,14 @@ import { useOpenGraph } from '@/hooks/useOpenGraph'
 const topics: Topic[] = [
   {
     title: 'Venue',
-    body: <p>Venue, transportation, parking, and accessibility information: TBA.</p>,
+    body: <p>JavaZone 2027 is held at Oslo Spektrum on September 15–16. Transportation, parking, and accessibility information: TBA.</p>,
   },
   {
     title: 'Workshops',
     body: (
       <p>
-        Workshops take place the day before the main conference. The workshops are included in your conference ticket, but seating is limited so make
-        sure to register early. Date and location: TBA.
+        Workshops take place at Rebel, Oslo on September 14, the day before the main conference. The workshops are included in your conference ticket,
+        but seating is limited so make sure to register early.
       </p>
     ),
   },

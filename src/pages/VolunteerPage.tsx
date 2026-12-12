@@ -34,7 +34,7 @@ const faq = [
   },
   {
     q: 'When do I need to show up as a volunteer?',
-    a: 'Training and info will be given the day before the conference, and you need to show up on both conference days. Dates TBA.',
+    a: 'Training and info will be given on September 14, the day before the conference, and you need to show up on both conference days, September 15–16.',
   },
   {
     q: 'When is the application deadline?',

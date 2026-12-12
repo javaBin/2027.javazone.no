@@ -5,7 +5,6 @@ import HistoryPage from '@/pages/HistoryPage.tsx'
 import InfoPage from '@/pages/InfoPage.tsx'
 import JourneyZonePage from '@/pages/JourneyZonePage'
 import MainPage from '@/pages/MainPage.tsx'
-import PartnerInfoPage from '@/pages/PartnerInfoPage.tsx'
 import PartnerPage from '@/pages/PartnerPage.tsx'
 import TicketsPage from '@/pages/TicketsPage.tsx'
 import VolunteerPage from '@/pages/VolunteerPage'
@@ -19,7 +18,8 @@ const AppRoutes = () => {
       <Route path="/" element={<MainPage />} />
       <Route path="/tickets" element={<TicketsPage />} />
       <Route path="/partner" element={<PartnerPage />} />
-      <Route path="/partner/info" element={<PartnerInfoPage />} />
+      {/* Partner info was merged into /partner; keep old links working */}
+      <Route path="/partner/info" element={<Navigate to="/partner" replace />} />
       <Route path="/history" element={<HistoryPage />} />
       <Route path="/info" element={<InfoPage />} />
       <Route path="/speaker/*" element={<SpeakerRoutes />} />
